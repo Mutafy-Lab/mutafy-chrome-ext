@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Mutafy — Shopee SEA, TikTok Shop & 1688 Profit Calculator",
+  "version": "1.0.0",
+  "description": "Zero-permission instant 2026 Shopee MY/SG/ID/TH/PH/VN, TikTok Shop affiliate ROAS & 1688 RMB landed cost profit calculator.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Mutafy Profit & FX Calculator"
+  },
+  "permissions": [],
+  "homepage_url": "https://mutafy-lab.github.io/"
+}
